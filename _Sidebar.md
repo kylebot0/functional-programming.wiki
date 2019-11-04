@@ -1,0 +1,7 @@
+## General
+- [1 Research](https://github.com/kylebot0/frontend-applications/wiki/1-Research)
+- [2 Concept](https://github.com/kylebot0/frontend-applications/wiki/2-Concept)
+
+## Proces
+
+- [3 Journal](https://github.com/kylebot0/frontend-applications/wiki/5-Journal)
