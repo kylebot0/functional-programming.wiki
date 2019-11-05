@@ -3,7 +3,7 @@ During this course I created a datavisualisation with D3, my concept is that i'm
 
 ## Data
 The data i'll be using is from a SparQL query.
-```json
+```javascript
 Data: {
     materialBroad: string,
     materialBroad2: string,
