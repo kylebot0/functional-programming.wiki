@@ -1,5 +1,5 @@
 ## General
-- [1 Research](https://github.com/kylebot0/frontend-applications/wiki/1-Research)
+- [1 Research](https://github.com/kylebot0/functional-programming/wiki/1-Research)
 - [2 Concept](https://github.com/kylebot0/functional-programming/wiki/2-Concept)
 
 ## Proces
