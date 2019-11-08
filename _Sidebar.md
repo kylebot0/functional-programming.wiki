@@ -5,3 +5,4 @@
 ## Proces
 
 - [3 Journal](https://github.com/kylebot0/frontend-applications/wiki/5-Journal)
+- [4 Exercises](https://github.com/kylebot0/functional-programming/wiki/4-Exercises)
