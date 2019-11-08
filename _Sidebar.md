@@ -1,8 +1,8 @@
 ## General
 - [1 Research](https://github.com/kylebot0/frontend-applications/wiki/1-Research)
-- [2 Concept](https://github.com/kylebot0/frontend-applications/wiki/2-Concept)
+- [2 Concept](https://github.com/kylebot0/functional-programming/wiki/2-Concept)
 
 ## Proces
 
-- [3 Journal](https://github.com/kylebot0/frontend-applications/wiki/5-Journal)
+- [3 Journal](https://github.com/kylebot0/functional-programming/wiki/3-Journal)
 - [4 Exercises](https://github.com/kylebot0/functional-programming/wiki/4-Exercises)
