@@ -6,4 +6,4 @@
 
 - [3 Journal](https://github.com/kylebot0/functional-programming/wiki/3-Journal)
 - [4 Exercises](https://github.com/kylebot0/functional-programming/wiki/4-Exercises)
-- [5 Query](https://github.com/kylebot0/functional-programming/wiki/5-Query)
+- [5 Query and data](https://github.com/kylebot0/functional-programming/wiki/5-Query)
