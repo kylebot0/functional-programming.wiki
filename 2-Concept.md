@@ -76,4 +76,4 @@ Because the count is wrong from the data i receive, i had to do something, inste
 ![](https://github.com/kylebot0/functional-programming/blob/master/Github_images/Schermafbeelding%202019-11-13%20om%2016.31.30.png)
 
 This one is a more narrower search of the categories. That way you can easily see that there's a ton of different photo types.
-![](![](https://github.com/kylebot0/functional-programming/blob/master/Github_images/Schermafbeelding%202019-11-13%20om%2016.31.30.png))
+![](https://github.com/kylebot0/functional-programming/blob/master/Github_images/Schermafbeelding%202019-11-13%20om%2016.31.30.png))
