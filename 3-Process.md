@@ -190,7 +190,7 @@ g.selectAll("g")
     .append("path")
 ```
 To give color to my diagram i use this style. It fills every path according to every child or parent node. If it's from a different node it should get a new color.
-``javascript
+```javascript
 .style("fill", d => {
       // Get color of children
         while (d.depth > 1) d = d.parent; return color(d.data.name);
