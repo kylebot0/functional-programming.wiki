@@ -77,3 +77,7 @@ Because the count is wrong from the data i receive, i had to do something, inste
 
 This one is a more narrower search of the categories. That way you can easily see that there's a ton of different photo types.
 ![](https://github.com/kylebot0/functional-programming/blob/master/Github_images/Schermafbeelding%202019-11-13%20om%2016.31.52.png)
+
+### Version 3
+![](https://github.com/kylebot0/functional-programming/blob/master/Github_images/Schermafbeelding%202019-11-14%20om%2012.50.45.png)
+![](https://github.com/kylebot0/functional-programming/blob/master/Github_images/Schermafbeelding%202019-11-14%20om%2014.21.57.png)
