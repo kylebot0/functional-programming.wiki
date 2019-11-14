@@ -4,6 +4,6 @@
 
 ## Proces
 
-- [3 Journal](https://github.com/kylebot0/functional-programming/wiki/3-Journal)
+- [3 Proces](https://github.com/kylebot0/functional-programming/wiki/3-Proces)
 - [4 Exercises](https://github.com/kylebot0/functional-programming/wiki/4-Exercises)
 - [5 Query and data](https://github.com/kylebot0/functional-programming/wiki/5-Query)
