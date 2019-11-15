@@ -140,7 +140,7 @@ function changeJsonParent(results) {
 To change the data i wrote this function. It makes a newArray with the new values gotten from the original query. The newArray contains a top node with the name materials and an array of children, which is empty. And with the forEach i map over every item and get the values from the query, i then push them to a newArray which i return to the fetch. 
 
 ### D3 SVG
-I then pass all of the data from the changeJsonParent function to the makeSVG function disguised as nodeData.
+I then pass all of the data from the changeJsonParent function to the makeSVG function disguised as nodeData. A bit of this code is from https://bl.ocks.org/denjn5/e1cdbbe586ac31747b4a304f8f86efa5 and it's just not possible to find anything else about sunburst diagrams, with code that i fully understand.
 
 ```javascript
 function makeSVG(nodeData) {
