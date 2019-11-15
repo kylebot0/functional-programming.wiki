@@ -44,7 +44,7 @@ let stringArray = dataString.split("\n");
 let newStringArray = [];
 ```
 
-With this tiny bit of code i decide to split the original string to an array with where it ends at a newline. Then i decided to make a new array, to put everything in to not overwrite the original array. 
+With this tiny bit of code i decide to split the original string to an array with where it ends at a newline. Then i decided to make a new array, to put everything in to not overwrite the original array. This isn't quite a pure function
 
 ```javascript
 function parseStringsInArrayToHexcode(stringArray) {
@@ -66,7 +66,11 @@ function parseStringsInArrayToHexcode(stringArray) {
   return newStringArray;
 }
 ```
+This piece of code loops over the entire array and assigns the value hexCode to the value of the index.
 
+```javascript
+ for (let hexCode of stringArray) {
+````
 As we had to to apply functional programming to the code, i did some refactoring and got some external function to make the code cleaner and more reusable. With the for of loop i loop over the entire array and check if it has certain values, and if it contains that value i change it. When changed i need to save it to the new array. I do that with the function pushToNewArray(hexCode). 
 
 ```javascript
