@@ -199,3 +199,61 @@ To give color to my diagram i use this style. It fills every path according to e
     })
 ```
 
+### Children
+An important thing in a sunburst is ofcourse the children that connect to the parent. I do that with a search to a more narrower query. In the previous json change, i added a uri and children to a node. Now i want to query that uri and add children from that query. 
+
+```javascript
+function changeJsonChildren(broadArray) {
+  console.log(broadArray);
+  broadArray[0].children.forEach((item, i) => {
+   let uri = broadArray[0].children[i].uri;
+    const queryNarrow = `
+        PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+        SELECT  ?materialNarrow ?materialLabel (COUNT(?materialLabel) AS ?countMaterialLabel) 
+        WHERE {
+        VALUES ?term  {<${uri}>}
+        ?term skos:narrower ?materialNarrow .
+        #?materialNarrow skos:narrower ?materialNarrow2 .
+        ?materialNarrow skos:prefLabel ?materialLabel .
+        }ORDER BY DESC(?countMaterialLabel)
+        LIMIT 100
+`;
+    fetch(url + "?query=" + encodeURIComponent(queryNarrow) + "&format=json")
+      .then(res => res.json())
+      .then(json => {
+        let childrenArray = json.results.bindings;
+        childrenArray.forEach(e => {
+          let currentObject = {
+            uri: e.materialNarrow.value,
+            name: e.materialLabel.value,
+            // value: e.countMaterialLabel.value,
+            children: []
+          };
+          broadArray[0].children[i].children.push(currentObject);
+        });
+        console.log(broadArray)
+        return broadArray;
+      })
+  });
+}
+```
+
+I do almost the same thing as the original changeJsonParent function, except i fetch a couple of times for the children and add the correct values. I maybe want to add in the future more children, so i still make a empty array of children.
+
+### Async / Promises
+The only problem i'm getting is that the fetches are async, in the future i want to resolve that but for now i just use a timeout due to too little time.
+```javascript
+.then(narrowArray => {
+      setTimeout(() => {
+        changeJsonChildrenOfChildren(narrowArray);
+      }, 1000);
+      return narrowArray;
+    })
+    .then(data => {
+      setTimeout(() => {
+        console.dir(data);
+        makeSVG(data);
+      }, 4000);
+    });
+```
