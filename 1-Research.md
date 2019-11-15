@@ -24,5 +24,10 @@ And the advantages of using functional programming:
 3. There is no shared state
 4. Uses pure functions
 
+### Pure functions 
+A pure function is a function where the return value is only determined by its input values, without observable side effects. This is how functions in math work: Math.cos(x) will, for the same value of x, always return the same result. Computing it does not change x. It does not write to log files, do network requests, ask for user input, or change program state. It’s a coffee grinder: beans go in, powder comes out, end of story.
+
+When a function performs any other “action”, apart from calculating its return value, the function is impure. It follows that a function which calls an impure function is impure as well.
+
 ### So what is better?
 In my opinion each paradigm has it's own benefits, however if you want to create programs for other people or if you're working in a large team. I think functional programming can be better option for you. That is because if you can reuse functions it can be useful for your team, also the more declarative method of writing code can be more readable for a team. But object oriënted might be easier to learn, so i you're a beginner in learning javascript or any kind of language in particular i would suggest object oriënted. Although it all comes down to personal preference.
