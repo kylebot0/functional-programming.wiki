@@ -6,6 +6,8 @@ On monday we had an introduction to cleaning data. It was important because D3 d
 
 Next to that we also got to meet Rik, Rik specializes in collections and their data. He wanted to see a visualisation based on the materials that were used the most throughout the collection. This sounded like a great idea to visualize, so i decided to stick with it. I also found a useful diagram that i could visualize it with
 
+## Concept 
+To view the concept and it's different versions [check here](https://github.com/kylebot0/functional-programming/wiki/2-Concept)
 ## Data cleaning
 After we chose what kinda data we were gonna use, i saw that i didn't need a lot of data cleaning. So i had to do an exercise that cleaned some of the data up. More on that you can find on: [4 Exercises](https://github.com/kylebot0/functional-programming/wiki/4-Exercises). 
 
